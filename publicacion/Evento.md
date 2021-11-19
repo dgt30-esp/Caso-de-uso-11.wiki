@@ -20,8 +20,8 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
           "coordinates":[
               [
                   [-0.864299,41.646176],[-0.864162,41.646250],
-                  [-0.864135,41.646412],[-0.864408,41.646432],
-                  [-0.864453,41.646200],[-0.864299,41.646176]
+                  [-0.864135,41.646412],[-0.864408,41.646432],
+                  [-0.864453,41.646200],[-0.864299,41.646176]
               ]
           ]
       }
@@ -50,4 +50,4 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
     
     - coordinates (número decimal): coordenadas de tipo WGS 84 donde se ha generado el evento
 
-*<u>Nota:</u> En la URL de envío de evento, no es necesario especificar el número de identificación del parking ({baseUrl}/v1/parking/{municipalityIneCode}) o el código de municipio ({baseUrl}/v1/parking).*
+*<u>Nota:</u> En la URL de envío de evento, no es necesario especificar el número de identificación del parking ({baseUrl}/v1/parking/{municipalityIneCode}) o el código de municipio ({baseUrl}/v1/parking)*
