@@ -1,1 +1,129 @@
-Home
+El **caso de uso 11** está dedicado a la información relativa a aparcamientos.
+
+Este caso de uso permite el envío por parte de los suministradores de la información en tiempo real de la disponibilidad plazas de aparcamiento. 
+
+La plataforma cuenta con dos funcionalidades diferenciadas para la **publicación (envío)** y para la **suscripción (recepción)** de información. La primera es a través de una API REST y la segunda a través de un servicio MQTT en tiempo real.
+
+Tanto la funcionalidad de publicación como de suscripción requieren de certificados de acceso distintos que deben ser solicitados y suministrados por DGT 3.0. Estos certificados, de no haber sido solicitados ya, se deberán solicitar a *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
+
+A continuación se muestran las URLs con las que se accede a cada funcionalidad:
+
+| Modo        | URL                                    | Descripción                                                         |
+| ----------- | -------------------------------------- | ------------------------------------------------------------------- |
+| Publicación | https://pre.cmobility30.es/use-case-11 | Endpoint del entorno de integración de clientes para la publicación |
+| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883    | Endpoint del entorno de integración para la suscripción             |
+
+A continuación se describen las dos funcionalidades.
+
+## Publicación
+
+Este caso de uso dispone de una API REST para la publicación (envío) de los datos por parte de las empresas que así lo deseen. En los siguientes apartados se pueden encontrar los detalles de esta:
+
+- Los detalles generales para realizar una petición:
+
+> [General · (cmobility30.es)](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+
+- Información relativa al evento que se debe enviar:
+
+> [Evento](publicacion/Evento)
+
+## Suscripción
+
+Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:
+
+**MQTT (MQ Telemetry Transport)** es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.
+
+El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir**: cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.
+
+La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
+
+> usecase11/events
+
+En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
+
+```json
+{
+    "municipalityIneCode":50297,
+    "parkingId":1,
+    "freeCapacity":4,
+    "totalCapacity":5
+}
+```
+
+- municipalityIneCode (número entero): identificador del municipio donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
+
+- parkingId (número entero): identificador del aparcamiento
+
+- freeCapacity (número entero): número de plazas libres del aparcamiento
+
+- totalCapacity (número entero): capacidad total del aparcamiento
+
+Ver más información y un ejemplo de conexión [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
+
+**Nota:** *La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.*
+
+## Errores
+
+Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 – OK**, se pueden considerar **inválidas**. El formato de la respuesta de error es como el siguiente ejemplo:
+
+```json
+{
+    "status": 401,
+    "code": 1,
+    "message": "User not found or valid"
+}
+```
+
+*Esto no aplica para el **Caso de Uso 9 - Grúas**. La información relativa a los errores en ese caso se puede encontrar aquí.
+
+Estos errores tendrán tres categorías principales:
+
+#### Error de Autentificación
+
+- HTTP Status: **401 - Unauthorized**
+  
+  | Code | Message                 |
+  | ---- | ----------------------- |
+  | 1    | User not found or valid |
+
+#### Error de Cliente
+
+- HTTP Status: **400 - Bad Request**
+  
+  | Code | Message                                                             |
+  | ---- | ------------------------------------------------------------------- |
+  | 0    | Authenticate                                                        |
+  | 2    | Entity ID not found                                                 |
+  | 3    | Missing required property                                           |
+  | 4    | The entity received cannot be proccessed                            |
+  | 5    | Incorrect token received                                            |
+  | 6    | Expired token received                                              |
+  | 7    | There is an error with the token provided. Please request a new one |
+  | 8    | No token received                                                   |
+  | 9    | Required request body is missing                                    |
+  | 10   | Event is marked as expired by timestamp                             |
+  | 11   | Missing request header                                              |
+  | 12   | Access denied role                                                  |
+  | 13   | Unique key violated                                                 |
+  | 14   | There is an error in one or more elements                           |
+  | 15   | Free capacity should not be greater than total capacity             |
+  | 16   | Invalid GeoJson                                                     |
+  | 17   | GeoJson does not belong to municipality                             |
+
+En el caso de obtener un *error 3 - Missing required property* la respuesta obtenida tendrá un valor en el *message* que nos indicará los campos que faltan por enviar:
+
+```json
+{
+    "status": 400,
+    "code": 3,
+    "message": "[deviceTypeId: must not be null, deviceUseTypeId: must not be null, informationQualityId: must not be null]"
+}
+```
+
+#### Error de Servidor
+
+- HTTP Status: **500 - Internal Server Error**
+  
+  | Code | Message        |
+  | ---- | -------------- |
+  | 18   | Internal error |
