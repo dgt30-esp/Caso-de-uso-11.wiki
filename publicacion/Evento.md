@@ -40,7 +40,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - postalCode (número entero): código postal del aparcamiento
   
-  - timetable (texto):
+  - timetable (texto): Horario aparcamiento
   
   - totalCapacity (número entero): capacidad total del aparcamiento
   
