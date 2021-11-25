@@ -27,6 +27,10 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 > [Evento](publicacion/Evento)
 
+- Información relativa a los métodos para modificar la información de un aparcamiento:
+
+> [Métodos](publicacion/Metodos)
+
 ## Suscripción
 
 Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:
