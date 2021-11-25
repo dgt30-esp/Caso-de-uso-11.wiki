@@ -27,7 +27,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 > [Evento](publicacion/Evento)
 
-- Información relativa a los métodos para modificar la información de un aparcamiento:
+- Información relativa a los métodos para obtener o modificar la información de un aparcamiento:
 
 > [Métodos](publicacion/Metodos)
 
