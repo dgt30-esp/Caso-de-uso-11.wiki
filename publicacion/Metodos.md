@@ -4,7 +4,7 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
 
 - Method: POST
 
-- URL: {baseUrl}/v1/parking/{municipalityIneCode}/{parkingId}
+- URL: {baseUrl}/v1/parking
 
 - Body:
   
@@ -29,8 +29,6 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
       }
   }
   ```
-  
-  *<u>Nota:</u> En la URL de envío del método POST, no es necesario especificar el número de identificación del parking ({baseUrl}/v1/parking/{municipalityIneCode}) o el código de municipio ({baseUrl}/v1/parking)*
 
 #### Obtener información de los aparcamientos
 
