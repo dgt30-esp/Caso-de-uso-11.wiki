@@ -36,7 +36,7 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
 
 - URL: {baseUrl}/v1/parking/{municipalityIneCode}
 
-- Obtiene información de los datos de un aparcamiento (municipalityIneCode, parkingId, freeCapacity, totalCapacity)
+- Respuesta:
   
   ```json
   [
@@ -88,7 +88,7 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
 
 - URL: {baseUrl}/v1/parking/{municipalityIneCode}/{parkingId}
 
-- Obtiene información de los datos de un aparcamiento (municipalityIneCode, parkingId, freeCapacity, totalCapacity)
+- Respuesta:
   
   ```json
   [
@@ -119,5 +119,3 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
 - Method: DEL
 
 - URL: {baseUrl}/v1/parking/{municipalityIneCode}/{parkingId}
-
-- Borra los datos de un aparcamiento
