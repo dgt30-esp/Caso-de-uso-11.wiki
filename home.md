@@ -29,7 +29,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Información relativa a los métodos específicos del caso de uso:
 
-> [Métodos](publicacion/Metodos)
+> [Métodos de publicación](publicacion/Metodos)
 
 ## Suscripción
 
