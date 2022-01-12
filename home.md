@@ -25,7 +25,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Información relativa al evento que se debe enviar:
 
-> [Evento](publicacion/Evento)
+> [Metodos de suscripción](publicacion/Evento)
 
 - Información relativa a los métodos específicos del caso de uso:
 
