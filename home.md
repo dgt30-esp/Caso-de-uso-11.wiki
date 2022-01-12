@@ -78,7 +78,7 @@ Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 �
 }
 ```
 
-*Esto no aplica para el **Caso de Uso 9 - Grúas**. La información relativa a los errores en ese caso se puede encontrar aquí.
+*Esto no aplica para el **Caso de Uso 11 - Parkings**. La información relativa a los errores en ese caso se puede encontrar aquí.
 
 Estos errores tendrán tres categorías principales:
 
