@@ -25,7 +25,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Información relativa a los métodos específicos del caso de uso:
 
-> [Metodos de publicación](publicacion/Evento)
+> [Metodos de publicación](publicacion/Metodos)
 
 ## Suscripción
 
@@ -33,7 +33,7 @@ Además también podrá acceder a los siguientes métodos de la API REST para la
 
 Información relativa a los métodos específicos del caso de uso:
 
-> [Métodos de suscripción](publicacion/Metodos)
+> [Métodos de suscripción](suscripcion/Metodos)
 
 Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:
 
