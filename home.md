@@ -23,15 +23,17 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 > [General · (cmobility30.es)](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
 
-- Información relativa al evento que se debe enviar:
-
-> [Metodos de suscripción](publicacion/Evento)
-
 - Información relativa a los métodos específicos del caso de uso:
 
-> [Métodos de publicación](publicacion/Metodos)
+> [Metodos de publicación](publicacion/Evento)
 
 ## Suscripción
+
+Además también podrá acceder a los siguientes métodos de la API REST para la obtención de información:
+
+Información relativa a los métodos específicos del caso de uso:
+
+> [Métodos de suscripción](publicacion/Metodos)
 
 Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:
 

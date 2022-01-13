@@ -2,8 +2,10 @@
 
 **Publicación**
 
-- [Evento](publicacion/Evento)
+- [Métodos de publicación](publicacion/Metodos)
 
-- [Métodos](publicacion/Metodos)
+**Suscripción**
 
-- [FAQ](publicacion/FAQ)
+- [Métodos de suscripción](suscripcion/Metodos)
+
+[FAQ](publicacion/FAQ)
