@@ -1,6 +1,12 @@
 El **caso de uso 11** está dedicado a la información relativa a aparcamientos.
 
-Este caso de uso permite el envío por parte de los suministradores de la información en tiempo real de la disponibilidad plazas de aparcamiento. 
+Este caso de uso pretende la recopilación y publicación de forma centralizada y homogénea la información en tiempo real relativa a aparcamientos en las ciudades españolas. 
+
+Los agentes/terceros interesados pueden consumir la información mediante la suscripción.  Permite el envío por parte de los suministradores de la información en tiempo real consumida de la plataforma DGT 3.0 sobre la disponibilidad plazas de aparcamiento a los usuarios finales.  
+
+Los consumidores podrá publicar la información consumida en sus sistemas de información accesibles por el usuario final permitiendo a este planificar mejor sus desplazamientos y considerar el uso del transporte público.
+
+
 
 La plataforma cuenta con dos funcionalidades diferenciadas para la **publicación (envío)** y para la **suscripción (recepción)** de información. La primera es a través de una API REST y la segunda a través de un servicio MQTT en tiempo real.
 
@@ -8,10 +14,10 @@ Tanto la funcionalidad de publicación como de suscripción requieren de certifi
 
 A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 
-| Modo        | URL                                    | Descripción                                                         |
-| ----------- | -------------------------------------- | ------------------------------------------------------------------- |
-| Publicación | https://pre.cmobility30.es/use-case-11 | Endpoint del entorno de integración de clientes para la publicación |
-| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883    | Endpoint del entorno de integración para la suscripción             |
+| Modo        | URL                                    | Descripción                                                                                                                           |
+| ----------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Publicación | https://pre.cmobility30.es/use-case-11 | Endpoint del entorno de integración de clientes para la publicación (ciertos métodos de publicación serán accesibles para el consumo) |
+| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883    | Endpoint del entorno de integración para la suscripción                                                                               |
 
 A continuación se describen las dos funcionalidades.
 
@@ -27,13 +33,9 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 > [Metodos de publicación](publicacion/Metodos)
 
+**Nota:** *Algunos métodos de publicación para la obtención de información también podrán ser utilizados por los consumidores .*
+
 ## Suscripción
-
-Además también podrá acceder a los siguientes métodos de la API REST para la obtención de información:
-
-Información relativa a los métodos específicos del caso de uso:
-
-> [Métodos de suscripción](suscripcion/Metodos)
 
 Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:
 
@@ -65,6 +67,12 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 - totalCapacity (número entero): capacidad total del aparcamiento
 
 Ver más información y un ejemplo de conexión [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
+
+Además los suscriptores también podrá acceder a los siguientes métodos de publicación de la API REST para la obtención de información:
+
+- Información relativa a los métodos específicos de publicación accesibles:
+
+> [Métodos de suscripción](suscripcion/Metodos)
 
 **Nota:** *La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.*
 

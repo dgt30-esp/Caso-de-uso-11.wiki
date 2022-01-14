@@ -1,4 +1,4 @@
-Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, obtener información o eliminar un aparcamiento.
+Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, actualizar, obtener información o eliminar un aparcamiento.
 
 #### Crear aparcamiento
 
