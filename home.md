@@ -1,12 +1,8 @@
 El **caso de uso 11** está dedicado a la información relativa a aparcamientos.
 
-Este caso de uso pretende la recopilación y publicación de forma centralizada y homogénea la información en tiempo real relativa a aparcamientos en las ciudades españolas. 
-
-Los agentes/terceros interesados pueden consumir la información mediante la suscripción.  Permite el envío por parte de los suministradores de la información en tiempo real consumida de la plataforma DGT 3.0 sobre la disponibilidad plazas de aparcamiento a los usuarios finales.  
+Este caso de uso pretende la recopilación y publicación de forma centralizada y homogénea la información en tiempo real relativa a aparcamientos en las ciudades españolas. Los agentes/terceros interesados pueden consumir la información mediante la suscripción.  Permite el envío por parte de los suministradores de la información en tiempo real consumida de la plataforma DGT 3.0 sobre la disponibilidad plazas de aparcamiento a los usuarios finales.  
 
 Los consumidores podrá publicar la información consumida en sus sistemas de información accesibles por el usuario final permitiendo a este planificar mejor sus desplazamientos y considerar el uso del transporte público.
-
-
 
 La plataforma cuenta con dos funcionalidades diferenciadas para la **publicación (envío)** y para la **suscripción (recepción)** de información. La primera es a través de una API REST y la segunda a través de un servicio MQTT en tiempo real.
 
