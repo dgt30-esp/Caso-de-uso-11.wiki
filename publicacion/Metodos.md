@@ -41,7 +41,7 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
 
 - URL: {baseUrl}/v1/parking
 
-- Actualiza los datos de un aparcamiento (municipalityIneCode, parkingId, freeCapacity, totalCapacity)
+- Actualiza los datos de un aparcamiento (cityIne, parkingId, free, capacity)
   
   ```json
   [
@@ -57,13 +57,13 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
   
   *** = Campo requerido**
 
-- municipalityIneCode (número entero): identificador del municipio donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
+- cityIne(número entero): identificador del municipio donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
 
 - parkingId (número entero): identificador del aparcamiento
 
-- freeCapacity (número entero): plazas libres del aparcamiento
+- free(número entero): plazas libres del aparcamiento
 
-- totalCapacity (número entero): capacidad total del aparcamiento
+- capacity (número entero): capacidad total del aparcamiento
 
 - timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el parking se ha actualizado por última vez. Es necesario que no sea un timestamp futuro con respecto a la hora UTC actual. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
@@ -125,7 +125,7 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
 
 - Method: GET
 
-- URL: {baseUrl}/v1/parking/{municipalityIneCode}/{parkingId}
+- URL: {baseUrl}/v1/parking/{cityIne}/{parkingId}
 
 - Respuesta:
   
