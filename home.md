@@ -53,7 +53,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 }
 ```
 
-- municipalityIneCode (número entero): identificador del municipio donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
+- cityIne (número entero): identificador del municipio donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
 
 - parkingId (número entero): identificador del aparcamiento
 
