@@ -2,7 +2,7 @@
 
 - Method: GET
 
-- URL: {baseUrl}/v1/parking/{municipalityIneCode}
+- URL: {baseUrl}/v1/parking/{cityIne}
 
 - Respuesta:
   
@@ -97,7 +97,7 @@
 
 - Method: GET
 
-- URL: {baseUrl}/v1/parking/{municipalityIneCode}/{parkingId}
+- URL: {baseUrl}/v1/parking/{cityIne}/{parkingId}
 
 - Respuesta:
   
@@ -145,5 +145,5 @@
             ]
         ]
     }
-}
+  }
   ```
