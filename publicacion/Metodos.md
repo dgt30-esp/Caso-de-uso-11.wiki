@@ -41,7 +41,7 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
 
 - URL: {baseUrl}/v1/parking
 
-- Actualiza los datos de un aparcamiento (cityIne, parkingId, free, capacity)
+- Actualiza los datos de un aparcamiento (cityIne, parkingId, free, capacity, timestamp)
   
   ```json
   [
