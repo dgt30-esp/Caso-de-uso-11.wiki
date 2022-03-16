@@ -85,15 +85,15 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
   
   *** = Campo requerido**
   
-  · **cityIne ***: Identificador del municipio donde se genera el evento según el INE.
+  · **cityIne * **: Identificador del municipio donde se genera el evento según el INE.
   
-  · **parkingId ***: Identificador del aparcamiento.
+  · **parkingId * **: Identificador del aparcamiento.
   
   · **free**: Plazas libres del aparcamiento.
   
   · **capacity**: Capacidad del aparcamiento.
   
-  · **timestamp ***: Fecha de actualización de la información.
+  · **timestamp * **: Fecha de actualización de la información.
 
 #### Obtener información de los aparcamientos de un municipio
 
@@ -120,7 +120,7 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
           "type": "Polygon",
           "coordinates": [
               [
-  				[-0.880468,41.652120],
+                  [-0.880468,41.652120],
                   [-0.880676,41.652234],
                   [-0.880306,41.652211],
                   [-0.880575,41.652344],

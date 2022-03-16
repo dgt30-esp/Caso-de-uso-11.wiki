@@ -47,21 +47,21 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 {
     "cityIne":50297,
     "parkingId":1,
-    "free":4,
-    "capacity":5,
+    "free":14,
+    "capacity":158,
     "timestamp":"2021-03-15T13:34:00.000Z"
 }
 ```
 
-- cityIne (número entero): identificador del municipio donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
+- **cityIne** (número entero): identificador del municipio donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
 
 - **parkingId** (número entero): identificador del aparcamiento
 
-- free (número entero): número de plazas libres del aparcamiento
+- **free** (número entero): número de plazas libres del aparcamiento
 
-- capacity (número entero): capacidad total del aparcamiento
+- **capacity** (número entero): capacidad total del aparcamiento
 
-- timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el parking se ha actualizado por última vez. Es necesario que no sea un timestamp futuro con respecto a la hora UTC actual. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
+- **timestamp** (fecha UTC): fecha y hora en formato UTC del momento en el que el parking se ha actualizado por última vez. Es necesario que no sea un timestamp futuro con respecto a la hora UTC actual. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
 Ver más información y un ejemplo de conexión [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
 
