@@ -2,51 +2,94 @@
 
 - Method: GET
 
-- URL: {baseUrl}/v1/parking/{municipalityIneCode}
+- URL: {baseUrl}/v1/parking/{cityIne}
 
 - Respuesta:
   
   ```json
   [
-      {
-          "municipalityIneCode": 50297,
-          "name": "abcd",
-          "parkingId": "99",
-          "postalCode": 1,
-          "address": "abc",
-          "timetable": "abc",
-          "totalCapacity": 0,
-          "geoJsonAddress": {
-              "type": "Polygon",
-              "coordinates":[
+    {
+        "cityIne": 50297,
+        "cityName": "Zaragoza",
+        "parkingName": "abcd",
+        "parkingId": "9",
+        "cp": 1,
+        "address": "abc",
+        "timetable": "abc",
+        "capacity": 0,
+        "geometry": {
+            "type": "Polygon",
+            "coordinates": [
                 [
-                    [-0.864299,41.646176],[-0.864162,41.646250],
-                    [-0.864135,41.646412],[-0.864408,41.646432],
-                    [-0.864453,41.646200],[-0.864299,41.646176]
+                    [
+                        -0.864299,
+                        41.646176
+                    ],
+                    [
+                        -0.864162,
+                        41.64625
+                    ],
+                    [
+                        -0.864135,
+                        41.646412
+                    ],
+                    [
+                        -0.864408,
+                        41.646432
+                    ],
+                    [
+                        -0.864453,
+                        41.6462
+                    ],
+                    [
+                        -0.864299,
+                        41.646176
+                    ]
                 ]
-              ]
-           }
-      },
-      {
-          "municipalityIneCode": 50297,
-          "name": "abcd",
-          "parkingId": "1",
-          "postalCode": 1,
-          "address": "abc",
-          "timetable": "abc",
-          "totalCapacity": 5,
-          "freeCapacity": 4,
-          "geoJsonAddress": {
-              "type": "Polygon",
-              "coordinates":[
+            ]
+        }
+    },
+    {
+        "cityIne": 50297,
+        "cityName": "Zaragoza",
+        "parkingName": "abcd",
+        "parkingId": "10",
+        "cp": 1,
+        "address": "abc",
+        "timetable": "abc",
+        "capacity": 0,
+        "geometry": {
+            "type": "Polygon",
+            "coordinates": [
                 [
-                    [-0.864299,41.646176],[-0.864162,41.646250],
-                    [-0.864135,41.646412],[-0.864408,41.646432],
-                    [-0.864453,41.646200],[-0.864299,41.646176]
+                    [
+                        -0.864299,
+                        41.646176
+                    ],
+                    [
+                        -0.864162,
+                        41.64625
+                    ],
+                    [
+                        -0.864135,
+                        41.646412
+                    ],
+                    [
+                        -0.864408,
+                        41.646432
+                    ],
+                    [
+                        -0.864453,
+                        41.6462
+                    ],
+                    [
+                        -0.864299,
+                        41.646176
+                    ]
                 ]
-              ]
-          }
-      }
+            ]
+        }
+    }
   ]
   ```
 
@@ -54,30 +97,53 @@
 
 - Method: GET
 
-- URL: {baseUrl}/v1/parking/{municipalityIneCode}/{parkingId}
+- URL: {baseUrl}/v1/parking/{cityIne}/{parkingId}
 
 - Respuesta:
   
   ```json
-  [
-      {
-          "municipalityIneCode": 50297,
-          "name": "abcd",
-          "parkingId": "1",
-          "postalCode": 1,
-          "address": "abc",
-          "timetable": "abc",
-          "totalCapacity": 0,
-          "geoJsonAddress": {
-              "type": "Polygon",
-              "coordinates":[
+  {
+    "cityIne": 50297,
+    "cityName": "Zaragoza",
+    "parkingName": "abcd",
+    "parkingId": "2",
+    "cp": 1,
+    "observations": "Parking subterráneo",
+    "address": "abc",
+    "accessConditions": "Condiciones de acceso",
+    "timetable": "abc",
+    "capacity": 5,
+    "free": 4,
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
                 [
-                    [-0.864299,41.646176],[-0.864162,41.646250],
-                    [-0.864135,41.646412],[-0.864408,41.646432],
-                    [-0.864453,41.646200],[-0.864299,41.646176]
+                    -0.864299,
+                    41.646176
+                ],
+                [
+                    -0.864162,
+                    41.64625
+                ],
+                [
+                    -0.864135,
+                    41.646412
+                ],
+                [
+                    -0.864408,
+                    41.646432
+                ],
+                [
+                    -0.864453,
+                    41.6462
+                ],
+                [
+                    -0.864299,
+                    41.646176
                 ]
-              ]
-           }
-      }
-  ]
+            ]
+        ]
+    }
+  }
   ```

@@ -14,10 +14,13 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
       "name":"abcd",
       "parkingId":1,
       "address":"abc",
-      "postalCode":1,
+      "cp":1,
+      "observations":"abc",
+      "accessConditions":"abc",
       "timetable":"abc",
-      "totalCapacity":0,
-      "geoJsonAddress":{
+      "capacity":0,
+      "free": 5,
+      "geometry":{
           "type":"Polygon",
           "coordinates":[
               [
@@ -166,21 +169,22 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
 
 - Method: GET
 
-- URL: {baseUrl}/v1/parking/{municipalityIneCode}/{parkingId}
+- URL: {baseUrl}/v1/parking/{cityIne}/{parkingId}
 
 - Respuesta:
   
   ```json
   [
       {
-          "municipalityIneCode": 50297,
-          "name": "abcd",
+          "cityIne": 50297,
+          "cityName": "Zaragoza",
+          "parkingName": "abcd",
           "parkingId": "1",
-          "postalCode": 1,
+          "cp": 1,
           "address": "abc",
           "timetable": "abc",
-          "totalCapacity": 0,
-          "geoJsonAddress": {
+          "capacity": 0,
+          "geometry": {
               "type": "Polygon",
               "coordinates":[
                 [
