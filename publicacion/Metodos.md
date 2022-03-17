@@ -33,19 +33,19 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
   }
   ```
 
-       *** = Campo requerido**
+       **(*)= Campo requerido**
 
-- **cityIne ***: Identificador del municipio donde se genera el evento según el INE.
+- **(*)cityIne**: Identificador del municipio donde se genera el evento según el INE.
 
 - **cityName**: Ciudad en la que se encuentra el aparcamiento.
 
-- **parkingName ***: Nombre del aparcamiento.
+- **(*)parkingName**: Nombre del aparcamiento.
 
-- **parkingId ***: Identificador del aparcamiento.
+- **(*)parkingId**: Identificador del aparcamiento.
 
 - **address**: Dirección del aparcamiento.
 
-- **cp ***: Código postal del aparcamiento.
+- **(*)cp**: Código postal del aparcamiento.
 
 - **observations**:Información adicional del aparcamiento.
 
@@ -57,9 +57,9 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
 
 - **timestamp**: Fecha de última actualización de la información del aparcamiento.
 
-- **Timetable ***: Horario de funcionamiento del aparcamiento por día de la semana.
+- **(*)Timetable**: Horario de funcionamiento del aparcamiento por día de la semana.
 
-- **geometry *:** información geoespacial del aparcamiento.
+- **(*)geometry**: información geoespacial del aparcamiento.
 
 #### Actualización de un aparcamiento
 
@@ -83,17 +83,17 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
   ]
   ```
   
-  *** = Campo requerido**
+  **(*)= Campo requerido**
   
-  · **cityIne * **: Identificador del municipio donde se genera el evento según el INE.
+  · **(*)cityIne**: Identificador del municipio donde se genera el evento según el INE.
   
-  · **parkingId * **: Identificador del aparcamiento.
+  · **(*)parkingId**: Identificador del aparcamiento.
   
   · **free**: Plazas libres del aparcamiento.
   
   · **capacity**: Capacidad del aparcamiento.
   
-  · **timestamp * **: Fecha de actualización de la información.
+  · **(*)timestamp**: Fecha de actualización de la información.
 
 #### Obtener información de los aparcamientos de un municipio
 
