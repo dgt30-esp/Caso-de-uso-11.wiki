@@ -9,7 +9,7 @@
   ```json
   [
       {
-          {
+          
       "cityIne": 50297,
       "parkingName": "Parking Plaza España",
       "parkingId": 1,
@@ -106,6 +106,8 @@
 - Method: GET
 
 - URL: {baseUrl}/v1/parking/datex/static/{cityIne}
+
+- Respuesta:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
@@ -238,6 +240,8 @@ xsi:type="ParkingTablePublication">
 - Method: GET
 
 - URL: {baseUrl}/v1/parking/datex/dynamic/{cityIne}
+
+- Respuesta:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
