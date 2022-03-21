@@ -70,7 +70,7 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
   ]
   ```
 
-       **(*) = Campo requerido**
+       **(*)= Campo requerido**
 
 - **(*)cityIne**: Identificador del municipio donde se genera el evento según el INE.
 
@@ -96,7 +96,7 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
 
 - **(*)Timetable**: Horario de funcionamiento del aparcamiento por día de la semana.
 
-- **(*)geometry** información geoespacial del aparcamiento.
+- **(*)geometry**: información geoespacial del aparcamiento.
 
 #### Actualización de un aparcamiento
 
@@ -120,7 +120,7 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
   ]
   ```
   
-  **(*) = Campo requerido**
+  **(*)= Campo requerido**
   
   · **(*)cityIne**: Identificador del municipio donde se genera el evento según el INE.
   
@@ -272,7 +272,6 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
   ]
   ```
 
-#### 
 
 #### Borrar aparcamiento
 
