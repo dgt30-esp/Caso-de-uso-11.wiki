@@ -39,7 +39,9 @@ El protocolo admite un único patrón de mensajería, el patrón **Publicar-Susc
 
 La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
 
-> usecase11/events
+> usecase11/free/{cityIne}
+
+El parámetro **_cityIne_** es el identificador del municipio donde se genera el evento según el INE, hace referencia al municipio en la que sucede el evento por tanto cada municipio tendrá su propio tópico específico.
 
 En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
