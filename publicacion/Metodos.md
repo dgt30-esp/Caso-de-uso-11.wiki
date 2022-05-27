@@ -88,11 +88,11 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
 
 - **accessConditions**: Condiciones de acceso especiales del aparcamiento.
 
-- **free**: Plazas libres del aparcamiento.
+- **(*)free**: Plazas libres del aparcamiento.
 
-- **capacity**: Capacidad del aparcamiento.
+- **(*)capacity**: Capacidad del aparcamiento.
 
-- **timestamp**: Fecha de última actualización de la información del aparcamiento.
+- **(*)timestamp**: Fecha de última actualización de la información del aparcamiento.
 
 - **(*)Timetable**: Horario de funcionamiento del aparcamiento por día de la semana.
 
@@ -131,6 +131,23 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
   · **capacity**: Capacidad del aparcamiento.
   
   · **(*)timestamp**: Fecha de actualización de la información.
+
+  · **cityName**: Ciudad en la que se encuentra el aparcamiento.
+
+  · **parkingName**: Nombre del aparcamiento.
+
+  · **address**: Dirección del aparcamiento.
+
+  · **cp**: Código postal del aparcamiento.
+
+  · **observations**:Información adicional del aparcamiento.
+
+  · **accessConditions**: Condiciones de acceso especiales del aparcamiento.
+
+  · **Timetable**: Horario de funcionamiento del aparcamiento por día de la 
+  semana.
+
+  · **geometry**: información geoespacial del aparcamiento.
 
 #### Obtener información de los aparcamientos de un municipio
 
