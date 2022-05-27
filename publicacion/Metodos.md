@@ -126,9 +126,9 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
   
   · **(*)parkingId**: Identificador del aparcamiento.
   
-  · **free**: Plazas libres del aparcamiento.
+  · **(*)free**: Plazas libres del aparcamiento.
   
-  · **capacity**: Capacidad del aparcamiento.
+  · **(*)capacity**: Capacidad del aparcamiento.
   
   · **(*)timestamp**: Fecha de actualización de la información.
 
