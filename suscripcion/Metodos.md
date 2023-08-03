@@ -101,7 +101,9 @@
   ]
   ```
 
-#### Obtención de información estática de los aparcamientos de un municipio en formato Datex II
+#### Obtención de información estática de los aparcamientos de un municipio en formato Datex II v.3.4
+
+Se ha generado toda la información en este formato para facilitar la integración de clientes 
 
 - Method: GET
 
@@ -235,7 +237,10 @@ xsi:type="ParkingTablePublication">
 </d2:payload>
 ```
 
-#### Obtención de información dinámica de los aparcamientos de un municipio en formato Datex II
+#### Obtención de información dinámica de los aparcamientos de un municipio en formato Datex II v.3.4
+
+Se ha generado toda la información en este formato para facilitar la integración de clientes
+
 
 - Method: GET
 
