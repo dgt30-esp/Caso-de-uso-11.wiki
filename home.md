@@ -65,7 +65,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - **timestamp** (fecha UTC): fecha y hora en formato UTC del momento en el que el parking se ha actualizado por última vez. Es necesario que no sea un timestamp futuro con respecto a la hora UTC actual. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
-Ver más información y un ejemplo de conexión [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
+Ver más información y un ejemplo de conexión [aquí](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
 
 Además los suscriptores también podrá acceder a los siguientes métodos de publicación de la API REST para la obtención de información:
 
