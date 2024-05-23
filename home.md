@@ -21,11 +21,11 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Los detalles generales para realizar una petición:
 
-> [General · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+> [General · (cmobility30.es)](https://github.com/dgt30-esp/General/wiki)
 
 - Información relativa a los métodos específicos del caso de uso:
 
-> [Metodos de publicación](publicacion/Metodos)
+> [Metodos de publicación](https://github.com/dgt30-esp/Caso-de-uso-11/wiki/Metodos)
 
 **Nota:** *Algunos métodos de publicación para la obtención de información también podrán ser utilizados por los consumidores .*
 
@@ -65,7 +65,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - **timestamp** (fecha UTC): fecha y hora en formato UTC del momento en el que el parking se ha actualizado por última vez. Es necesario que no sea un timestamp futuro con respecto a la hora UTC actual. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
-Ver más información y un ejemplo de conexión [aquí](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
+Ver más información y un ejemplo de conexión [aquí](https://github.com/dgt30-esp/General/wiki/MQTT).
 
 Además los suscriptores también podrá acceder a los siguientes métodos de publicación de la API REST para la obtención de información:
 
