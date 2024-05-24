@@ -7,5 +7,3 @@
 **Suscripción**
 
 - [Métodos de suscripción](suscripcion/Metodos)
-
-[FAQ](publicacion/FAQ)
