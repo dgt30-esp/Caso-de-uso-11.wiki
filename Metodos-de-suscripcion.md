@@ -77,7 +77,6 @@
 - Respuesta:
   
   ```json
-  [
       {
           "cityIne": 50297,
           "cityName": "Zaragoza",
@@ -98,7 +97,6 @@
               ]
            }
       }
-  ]
   ```
 
 #### Obtención de información estática de los aparcamientos de un municipio en formato Datex II v.3.4
