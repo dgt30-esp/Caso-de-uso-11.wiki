@@ -45,11 +45,11 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 ```json
 {
-    "cityIne":50297,
-    "parkingId":1,
-    "parkingName":"Test",
-    "free":14,
-    "timestamp":"2021-03-15T13:34:00.000Z"
+    "cityIne": 50297,
+    "parkingId": 1,
+    "parkingName": "Test",
+    "free": 14,
+    "timestamp": "2021-03-15T13:34:00.000Z"
 }
 ```
 
