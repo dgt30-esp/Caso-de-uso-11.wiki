@@ -41,8 +41,6 @@ La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
 
 > out_usecase11_free_capacity
 
-El parámetro **_cityIne_** es el identificador del municipio donde se genera el evento según el INE, hace referencia al municipio en la que sucede el evento por tanto cada municipio tendrá su propio tópico específico.
-
 En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
 ```json
