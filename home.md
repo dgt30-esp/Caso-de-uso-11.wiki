@@ -11,7 +11,7 @@ A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 | Modo        | URL                                    | Descripción                                                                                                                           |
 | ----------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | Publicación | https://pre.cmobility30.es/use-case-11 | Endpoint del entorno de integración de clientes para la publicación (ciertos métodos de publicación serán accesibles para el consumo) |
-| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883    | Endpoint del entorno de integración para la suscripción                                                                               |
+| Suscripción | mqtt://preproduction.cmobility30.es:8883    | Endpoint del entorno de integración para la suscripción                                                                               |
 
 A continuación se describen las dos funcionalidades.
 
@@ -39,7 +39,7 @@ El protocolo admite un único patrón de mensajería, el patrón **Publicar-Susc
 
 La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
 
-> usecase11/free/{cityIne}
+> out_usecase11_free_capacity
 
 El parámetro **_cityIne_** es el identificador del municipio donde se genera el evento según el INE, hace referencia al municipio en la que sucede el evento por tanto cada municipio tendrá su propio tópico específico.
 
@@ -49,8 +49,8 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 {
     "cityIne":50297,
     "parkingId":1,
+    "parkingName":"Test",
     "free":14,
-    "capacity":158,
     "timestamp":"2021-03-15T13:34:00.000Z"
 }
 ```
@@ -59,9 +59,9 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - **parkingId** (número entero): identificador del aparcamiento
 
-- **free** (número entero): número de plazas libres del aparcamiento
+- **parkingName** (texto): nombre del aparcamiento
 
-- **capacity** (número entero): capacidad total del aparcamiento
+- **free** (número entero): número de plazas libres del aparcamiento
 
 - **timestamp** (fecha UTC): fecha y hora en formato UTC del momento en el que el parking se ha actualizado por última vez. Es necesario que no sea un timestamp futuro con respecto a la hora UTC actual. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
