@@ -149,6 +149,34 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
 
   · **geometry**: información geoespacial del aparcamiento.
 
+#### Actualización de las plazas libres de un aparcamiento.
+
+Se podrán actualizar las plazas libres de un aparcamiento proporcionando los identificadores del municipio y del aparcamiento (cityIne, parkingId, free).
+
+- Method: PUT
+
+- URL: {baseUrl}/v1/freeCapacity
+
+- Actualiza las plazas libres de un aparcamiento 
+
+```json
+  [
+      {
+      "cityIne":50297,
+      "parkingId":1,
+      "free":58
+      }
+  ]
+  ```
+
+  **(*)= Campo requerido**
+  
+  · **(*)cityIne**: Identificador del municipio donde se genera el evento según el INE.
+  
+  · **(*)parkingId**: Identificador del aparcamiento.
+  
+  · **(*)free**: Plazas libres del aparcamiento.
+
 #### Obtener información de los aparcamientos de un municipio
 
 - Method: GET
